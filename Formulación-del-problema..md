@@ -1,4 +1,4 @@
-haremos un avión de papel y palitos que pueda volar con motor y de apoyo con bandas elásticas
+haremos un avión de papel y palitos que pueda volar con motor y de apoyo con bandas elásticas y tambien le haremos un diseño especial para que tenga aerodinámica y pueda volar
 
 
 
