@@ -7,7 +7,7 @@ Hecho por:
 
 *Dennin gioel calle
 
-*Joskeiber leon ardila
+*Joskeiber leon arcila
 
 *Johan Santiago benitez
 
