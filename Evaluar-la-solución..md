@@ -1,1 +1,1 @@
-.
+para evaluar la solucion de nuestro avion de papel tenemos que planearlo y detallarlo definida mente que tenga buena forma y buen movimiento de planeo al momento de volar y planear.
