@@ -1,9 +1,5 @@
-[Materiales necesarios.](https://ecoinventos.com/como-hacer-un-avion-de-papel/#Materiales_necesarios)
-[Instrucciones.](https://ecoinventos.com/como-hacer-un-avion-de-papel/#Instrucciones)
-[Lo primero que debes hacer es buscar una hoja de papel.](https://ecoinventos.com/como-hacer-un-avion-de-papel/#Lo_primero_que_debes_hacer_es_buscar_una_hoja_de_papel)
-[Luego toma la hoja y dóblala al centro.](https://ecoinventos.com/como-hacer-un-avion-de-papel/#Luego_toma_la_hoja_y_doblala_al_centro)
-[A continuación, vuelve a abrirla y dobla una de las esquinas hasta la mitad, formando un triángulo.](https://ecoinventos.com/como-hacer-un-avion-de-papel/#A_continuacion_vuelve_a_abrirla_y_dobla_una_de_las_esquinas_hasta_la_mitad_formando_un_triangulo)
-[El siguiente paso es marcar muy bien con tu uña los dobleces que hagas al papel.](https://ecoinventos.com/como-hacer-un-avion-de-papel/#El_siguiente_paso_es_marcar_muy_bien_con_tu_una_los_dobleces_que_hagas_al_papel)
-[Ahora abre de nuevo la hoja y repite la operación con la otra esquina.](https://ecoinventos.com/como-hacer-un-avion-de-papel/#Ahora_abre_de_nuevo_la_hoja_y_repite_la_operacion_con_la_otra_esquina)
-[Marca de nuevo con tu uña.](https://ecoinventos.com/como-hacer-un-avion-de-papel/#Marca_de_nuevo_con_tu_una)
-[Abre la hoja de nuevo.](https://ecoinventos.com/como-hacer-un-avion-de-papel/#Abre_la_hoja_de_nuevo)
+Para conocer el proceso de nuestro avión de papel debemos conocer lo siguiente:
+
+1.tiene que tener una hoja de papel fina.
+2.tener buena forma.
+3.añadir hélice y motor para que pueda volar o planear.
