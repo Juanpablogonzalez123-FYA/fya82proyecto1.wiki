@@ -3,19 +3,21 @@
 Proyecto: Avion
 
 Hecho por:
-*Juan Pablo González
+*Juan Pablo González(coordinador)
 
-*Dennin gioel calle
+*Dennin Gioel Calle(instrumentista)
 
-*Joskeiber leon arcila
+*Joskeiber León Arcila(secretario)
 
-*Johan Santiago benitez
+*Johan Santiago Benítez(evaluador)
 
-Profesor: Juan Peréz
+Profesor: Juan Pérez
 
 Colombia-Medellin
 
 Grado: 8-2
 
 Tecnología e informática
+![hola xddd](https://user-images.githubusercontent.com/126509184/236316264-c07d0bfd-0a08-4341-8296-6f106111793d.png)
+
 ![maxresdefault](https://user-images.githubusercontent.com/126509184/222541110-323d024a-b512-4cca-ab09-9025148dfd38.jpg)
