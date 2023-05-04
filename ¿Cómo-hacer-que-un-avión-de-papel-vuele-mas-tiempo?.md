@@ -1,0 +1,1 @@
+Alarga las alas de tu avión de papel para que se deslice más lejos . Las alas largas permiten que el avión de papel se deslice distancias más largas por el aire, pero no pueden soportar lanzamientos rápidos. Optimice el tiempo de vuelo de los aviones de alas largas lanzándolos suavemente desde lo más alto posible.
