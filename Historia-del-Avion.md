@@ -16,3 +16,7 @@ Santos Dumont fue el primer hombre en despegar a bordo de un avión, impulsado p
 Heredero de una familia de prósperos [caficultores](https://es.wikipedia.org/wiki/Caf%C3%A9), se pudo dedicar al estudio de la ciencia y la mecánica en París. Al contrario de otros pioneros de la aviación de la época, dejaba sus descubrimientos en el [dominio público](https://es.wikipedia.org/wiki/Dominio_p%C3%BAblico) y sin registrar [patentes](https://es.wikipedia.org/wiki/Patente).
 
 La casa donde nació Santos Dumont está situada en el municipio de [Palmira](https://es.wikipedia.org/wiki/Santos_Dumont_(Minas_Gerais)) (hoy llamado Santos Dumont en su honor), a 240 km de [Belo Horizonte](https://es.wikipedia.org/wiki/Belo_Horizonte) y 220 km de [Río de Janeiro](https://es.wikipedia.org/wiki/R%C3%ADo_de_Janeiro_(ciudad)). El sitio fue transformado en el [Museo de Cabangu](https://es.wikipedia.org/wiki/Museo_de_Cabangu). También existe un pequeño [museo](https://es.wikipedia.org/wiki/Museo_Casa_de_Santos_Dumont_en_Petr%C3%B3polis) acerca de su vida y hazañas en la ciudad de [Petrópolis](https://es.wikipedia.org/wiki/Petr%C3%B3polis), en donde Dumont tenía una casa.
+
+![Alberto_Santos_Dumont_-_1-13675-0000-0000,_Acervo_do_Museu_Paulista_da_USP](https://github.com/Juanpablogonzalez123-FYA/fya82proyecto1/assets/126509184/adc22460-c116-408f-8250-7eaff1be3b86)
+
+**¿Quién Era Clemen Ader?**
