@@ -20,3 +20,8 @@ La casa donde nació Santos Dumont está situada en el municipio de [Palmira](ht
 ![Alberto_Santos_Dumont_-_1-13675-0000-0000,_Acervo_do_Museu_Paulista_da_USP](https://github.com/Juanpablogonzalez123-FYA/fya82proyecto1/assets/126509184/adc22460-c116-408f-8250-7eaff1be3b86)
 
 **¿Quién Era Clemen Ader?**
+
+Ader fue todo un innovador en muchos campos de la [ingeniería eléctrica](https://es.wikipedia.org/wiki/Ingenier%C3%ADa_el%C3%A9ctrica) y la [mecánica](https://es.wikipedia.org/wiki/Mec%C3%A1nica). Originalmente estudió la primera, y en 1878 llegó a mejorar el [teléfono](https://es.wikipedia.org/wiki/Tel%C3%A9fono) patentado por [Alexander Graham Bell](https://es.wikipedia.org/wiki/Alexander_Graham_Bell). Después de esto, estableció en 1880 el primer servicio telefónico de la ciudad de [París](https://es.wikipedia.org/wiki/Par%C3%ADs). Un año después ideó un artilugio al que llamó teatrófono, en el que los oyentes escuchaban los sonidos por dos canales de audio, uno para cada oreja, siendo el precursor del actual [estéreo](https://es.wikipedia.org/wiki/Est%C3%A9reo).[1](https://es.wikipedia.org/wiki/Cl%C3%A9ment_Ader#cite_note-1)​ Por añadidura, en 1903 desarrolló un motor V8 para la famosa carrera [París-Madrid](https://es.wikipedia.org/wiki/Par%C3%ADs-Madrid), produciendo unos pocos, aunque no consiguió venderlos.
+
+![220px-Clément_Ader_en_1910](https://github.com/Juanpablogonzalez123-FYA/fya82proyecto1/assets/126509184/92735e08-f2aa-4054-86c7-508c00d2ac54)
+
